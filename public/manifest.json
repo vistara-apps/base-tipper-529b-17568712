@@ -1,0 +1,14 @@
+{
+  "name": "Base Tipper",
+  "description": "Base Tipper is a Base Mini App built with Zara.",
+  "image": "https://dummyimage.com/1200x628/0a0b0d/ffffff.png&text=OG",
+  "external_url": "https://529b34f1-91d1-4a7c-880b-8098e2fe083e.vistara.dev",
+  "properties": {
+    "app": {
+      "name": "Base Tipper",
+      "description": "Base Tipper is a Base Mini App built with Zara.",
+      "url": "https://529b34f1-91d1-4a7c-880b-8098e2fe083e.vistara.dev",
+      "icon": "https://0co.to/images/zara-2.png"
+    }
+  }
+}
